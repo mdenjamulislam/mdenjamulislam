@@ -3,7 +3,7 @@
 - 🌱 I’m currently learning Artificial Intelligence and Expert Systems.
 - 💞️ I’m looking to collaborate on programming.
 ## My skills and Expertise
-[![My Skills](https://skillicons.dev/icons?i=expressjs,nodejs,python,tailwindcss,javascript,react,postgresql,figma&theme=light)](https://github.com/mdenjamulislam/)
+[![My Skills](https://skillicons.dev/icons?i=expressjs,nodejs,react,javascript,typescript,nextjs,tailwindcss,postgresql,python,php,docker,mongodb,mysql,wordpress,figma&theme=light)](https://github.com/mdenjamulislam/)
 ## 📫 How to reach me
 - You can reach me through the following channels:
 Email: enjamul.cse@gmail.com
