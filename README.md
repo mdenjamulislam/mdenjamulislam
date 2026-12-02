@@ -1,9 +1,9 @@
-👋 Hi there! I'm a front-end developer with a passion for programming. I am a student of CSE. I am experienced in HTML, CSS, TailwindCSS, React, JavaScript, TypeScript, Express Js, and Node Js. My expertise lies in utilizing various technologies and languages to build dynamic, user-friendly websites and applications. I love exploring new programming techniques and finding efficient solutions to complex problems. I often share my projects on GitHub, where I'm constantly experimenting and updating my skillset. If you're looking for someone who is dedicated, curious, and always striving for improvement.
+👋 Hi there! I'm a full-stack developer with a passion for programming. I am a student of CSE. I am experienced in HTML, CSS, TailwindCSS, React, JavaScript, TypeScript, Express Js, Next Js, Node Js, PostgreSQL, MongoDB, and MySQL. Also I knowldge in PHP and Python programming.  My expertise lies in utilizing various technologies and languages to build dynamic, user-friendly websites and applications. I love exploring new programming techniques and finding efficient solutions to complex problems. I often share my projects on GitHub, where I'm constantly experimenting and updating my skillset. If you're looking for someone who is dedicated, curious, and always striving for improvement.
 - 👀 I’m interested in programming and IOT.
-- 🌱 I’m currently learning web development and designing.
+- 🌱 I’m currently learning Artificial Intelligence and Expert Systems.
 - 💞️ I’m looking to collaborate on programming.
 ## My skills and Expertise
-[![My Skills](https://skillicons.dev/icons?i=html,css,bootstrap,tailwindcss,javascript,react,wordpress,figma&theme=light)](https://github.com/mdenjamulislam/)
+[![My Skills](https://skillicons.dev/icons?i=expressjs,nodejs,python,tailwindcss,javascript,react,postgresql,figma&theme=light)](https://github.com/mdenjamulislam/)
 ## 📫 How to reach me
 - You can reach me through the following channels:
 Email: enjamul.cse@gmail.com
